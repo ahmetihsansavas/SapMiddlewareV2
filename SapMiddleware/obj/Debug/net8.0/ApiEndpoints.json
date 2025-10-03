@@ -1,0 +1,88 @@
+[
+  {
+    "ContainingType": "SapMiddleware.Controllers.ContactController",
+    "Method": "GetContactDetail",
+    "RelativePath": "api/Contact",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SapMiddleware.Controllers.ContactController",
+    "Method": "iasTokenTest",
+    "RelativePath": "api/Contact/iasTokenTest",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "token",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SapMiddleware.Controllers.ContactController",
+    "Method": "Test",
+    "RelativePath": "api/Contact/test",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SapMiddleware.Controllers.ContactController",
+    "Method": "Test2",
+    "RelativePath": "api/Contact/test2",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SapMiddleware.Controllers.ContactController",
+    "Method": "Test3",
+    "RelativePath": "api/Contact/test3",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SapMiddleware.Controllers.ContactController",
+    "Method": "Test4",
+    "RelativePath": "api/Contact/test4",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SapMiddleware.Controllers.ContactController",
+    "Method": "Test5",
+    "RelativePath": "api/Contact/test5",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SapMiddleware.Controllers.NotificationController",
+    "Method": "GetNotifications",
+    "RelativePath": "api/Notification",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

@@ -1,0 +1,15 @@
+﻿applications:
+- name: btp-netcore-sap-middleware-dev2
+  buildpacks: 
+  -  https://github.com/cloudfoundry/dotnet-core-buildpack.git
+  command: dotnet SapMiddleware.dll
+  memory: 1248MB
+  disk_quota: 1248MB
+  random-route: false
+  instances: 1
+  env:
+    CACHE_NUGET_PACKAGES: false
+  services:
+   - my-connectivity
+   - my-destination
+   - btc-socar-front  

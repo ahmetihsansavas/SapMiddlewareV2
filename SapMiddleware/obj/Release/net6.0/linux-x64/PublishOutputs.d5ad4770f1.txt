@@ -1,0 +1,13 @@
+C:\Users\ahsavas\Desktop\SapMiddleware\out\SapMiddleware
+C:\Users\ahsavas\Desktop\SapMiddleware\out\appsettings.Development.json
+C:\Users\ahsavas\Desktop\SapMiddleware\out\appsettings.json
+C:\Users\ahsavas\Desktop\SapMiddleware\out\SapMiddleware.dll
+C:\Users\ahsavas\Desktop\SapMiddleware\out\SapMiddleware.deps.json
+C:\Users\ahsavas\Desktop\SapMiddleware\out\SapMiddleware.runtimeconfig.json
+C:\Users\ahsavas\Desktop\SapMiddleware\out\SapMiddleware.pdb
+C:\Users\ahsavas\Desktop\SapMiddleware\out\AutoMapper.dll
+C:\Users\ahsavas\Desktop\SapMiddleware\out\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+C:\Users\ahsavas\Desktop\SapMiddleware\out\Microsoft.OpenApi.dll
+C:\Users\ahsavas\Desktop\SapMiddleware\out\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\ahsavas\Desktop\SapMiddleware\out\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\ahsavas\Desktop\SapMiddleware\out\Swashbuckle.AspNetCore.SwaggerUI.dll
